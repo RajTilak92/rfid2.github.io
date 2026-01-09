@@ -1,0 +1,102 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(120deg, #1e3c72, #2a5298);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    margin: 40px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+    text-align: center;
+    color: #2a5298;
+    margin-bottom: 20px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #2a5298;
+    color: #fff;
+    padding: 10px;
+}
+
+td {
+    padding: 8px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background: #f2f6ff;
+}
+
+.status-Inside {
+    color: green;
+    font-weight: bold;
+}
+
+.status-Outside {
+    color: red;
+    font-weight: bold;
+}
+
+/* BUTTONS */
+a.button {
+    text-decoration: none;
+    background: #2a5298;
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 6px;
+    margin-right: 10px;
+}
+
+a.button:hover {
+    background: #1e3c72;
+}
+
+/* FORM */
+input,
+button {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+button {
+    background: #2a5298;
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+
+button:hover {
+    background: #1e3c72;
+}
+form input {
+    border: 2px solid #2a5298;
+    border-radius: 6px;
+}
+
+form button {
+    cursor: pointer;
+}
+.counter {
+    background: #f2f6ff;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 18px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}

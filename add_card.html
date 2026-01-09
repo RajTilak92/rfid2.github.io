@@ -1,0 +1,28 @@
+<link rel="stylesheet" href="style.css">
+<div class="container">
+    <h2>Add New Student</h2>
+
+    <form action="add_card.php" method="POST">
+        <input name="uid" placeholder="RFID UID" required>
+        <input name="name" placeholder="Student Name" required>
+        <input name="student_id" placeholder="Student ID" required>
+        <input name="year" placeholder="Year">
+        <input name="phone" placeholder="Phone No">
+        <input name="gender" placeholder="Gender">
+        <input name="room" placeholder="Room No">
+        <input name="department" placeholder="Department">
+        <input name="branch" placeholder="Branch">
+        <button>Add Student</button>
+    </form>
+</div>
+<div style="display:flex; gap:20px; margin-bottom:20px;">
+    <div class="container">📥 Entries Today: <b>
+            <?= $totalEntry ?>
+        </b></div>
+    <div class="container">📤 Exits Today: <b>
+            <?= $totalExit ?>
+        </b></div>
+    <div class="container">🏫 Currently Inside: <b>
+            <?= $currentInside ?>
+        </b></div>
+</div>
